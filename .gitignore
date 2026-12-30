@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+# FactSet's data, and everything made from it, stays out of the repository
+*.pdf
+*.pkl
+*.json
+*.xlsx
+*.docx
+*.txt
+/data/
+/w/
+!config.example.json
+!assets/tracker_template.xlsx
