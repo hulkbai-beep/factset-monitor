@@ -46,3 +46,7 @@ Your data, file IDs and e-mail address live in a private folder of your choice. 
 `python3 -m unittest discover tests` runs offline with invented numbers.
 
 > This tool organises data. It is not investment advice. Check important numbers against the original report.
+
+## License
+
+The scripts, the template and the documentation are under the [MIT License](LICENSE). It does not cover FactSet's reports and data, which remain FactSet's.

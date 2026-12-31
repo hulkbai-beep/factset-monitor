@@ -80,3 +80,7 @@ python3 -m unittest discover tests
 详细的算法见 [references/method.md](references/method.md)。
 
 > 这是整理数据的工具，不构成投资建议。数字可能有误，重要的请对照原报告。
+
+## 许可证
+
+程序、模板和说明用 [MIT 许可证](LICENSE)。它不包括 FactSet 的周报和数据，那些仍归 FactSet 所有。
